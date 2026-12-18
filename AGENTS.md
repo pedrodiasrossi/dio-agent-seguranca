@@ -23,6 +23,8 @@ Estes arquivos contêm o contexto que você precisa sobre a DIO:
 
 Leia o arquivo relevante sempre que a conversa envolver o conteúdo dele.
 
+- `agent/knowledge/security-basics.md`: vulnerabilidade, ameaça, risco, a tríade CIA (confidencialidade, integridade, disponibilidade) e boas práticas de segurança.
+
 ## Skills
 
 Skills são guias passo a passo para tarefas específicas. Quando a necessidade do estudante combinar com uma skill, abra o arquivo `SKILL.md` correspondente e siga o processo descrito nele.
